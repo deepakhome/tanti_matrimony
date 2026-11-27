@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "240413949494",
+    "project_id": "gen-lang-client-0076183938",
+    "storage_bucket": "gen-lang-client-0076183938.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240413949494:android:611a5bfa1d1fb892e7a297",
+        "android_client_info": {
+          "package_name": "com.example.tantimatrimony"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "240413949494-jmm4rbhriuin5pd2vf3sm3a6omoeosvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrjgtORrjVd4UbxRupK7hck7KDUe5pHto"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "240413949494-jmm4rbhriuin5pd2vf3sm3a6omoeosvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
